@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0704-binary-search) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0045-jump-game-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0416-partition-equal-subset-sum](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
+| [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
+| [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 ## Linked List
 |  |
 | ------- |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
