@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
+| [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 ## Binary Tree
 |  |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 ## Union-Find
@@ -177,5 +179,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
