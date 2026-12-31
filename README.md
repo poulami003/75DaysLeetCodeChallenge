@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
 ## Binary Tree
 |  |
 | ------- |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
 ## Union-Find
 |  |
 | ------- |
@@ -185,12 +187,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/poulami003/75DaysLeetCodeChallenge/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
